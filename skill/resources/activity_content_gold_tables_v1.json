@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "description": "Manually specified structural expectations for representative real full-text tables. This validates table interpretation, not biological causality or model readiness.",
+  "tables": [
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/cbdv.202502485",
+      "table_id": "cbdv70802-tbl-0003",
+      "expected_row_count": 48,
+      "expected_endpoints": ["antibacterial_mic"],
+      "expected_target_count": 9,
+      "expected_object_by_subject": {
+        "Dichloromethane leaf extract": "extract",
+        "Methanol leaf extract": "extract",
+        "Stem bark extract": "extract",
+        "Root extract": "extract",
+        "Ampicillin": "compound",
+        "Chloramphenicol": "compound",
+        "Ciprofloxacin": "compound",
+        "Erythromycin": "compound",
+        "Gentamicin": "compound"
+      },
+      "expected_units": ["mg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/fsn3.4531",
+      "table_id": "fsn34531-tbl-0005",
+      "expected_row_count": 15,
+      "expected_endpoints": ["abts", "dmpd", "dpph"],
+      "expected_subject_count": 5,
+      "expected_object_by_subject": {
+        "BHA": "compound",
+        "BHT": "compound",
+        "Trolox": "compound",
+        "α‐Tocopherol": "compound",
+        "Pollen": "material"
+      },
+      "forbidden_header_regex": "(?:^|\\|\\s)r\\s*(?:2|\\^2|²)(?:$|\\s|\\|)"
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/cbdv.202500400",
+      "table_id": "cbdv70100-tbl-0003",
+      "expected_row_count": 24,
+      "expected_endpoints": ["cytotoxicity"],
+      "expected_targets": ["HT29", "MCF7", "MRC5", "SW480"],
+      "expected_object_by_subject": {
+        "MVCE": "extract",
+        "MVCF": "fraction",
+        "MVEF": "fraction",
+        "MVPF": "fraction",
+        "MVRF": "fraction",
+        "Doxorubicin": "compound"
+      },
+      "expected_units": ["µg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/bmc.70509",
+      "table_id": "bmc70509-tbl-0001",
+      "expected_row_count": 7,
+      "expected_endpoints": ["ic50"],
+      "expected_targets": ["CA INCQS 40006", "CK INCQS 40095", "CT INCQS 40042"],
+      "expected_object_by_subject": {
+        "Fraction": "fraction",
+        "Fluconazole": "compound",
+        "FSJ + FCZ": "combination"
+      },
+      "expected_units": ["µg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/fsn3.71282",
+      "table_id": "fsn371282-tbl-0009",
+      "expected_row_count": 35,
+      "expected_endpoints": ["abts", "beta_carotene_bleaching", "copper_chelation", "dpph", "iron_chelation"],
+      "expected_subject_count": 10,
+      "expected_object_by_subject": {
+        "MeOH": "extract",
+        "EtOH": "extract",
+        "AEH": "fraction",
+        "AENH": "fraction",
+        "AqH": "fraction",
+        "AqNH": "fraction",
+        "AA": "compound",
+        "Trolox": "compound",
+        "BHT": "compound",
+        "ETDA": "compound"
+      },
+      "expected_units": ["µg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-025-97875-7",
+      "table_id": "Tab2",
+      "expected_row_count": 69,
+      "expected_endpoints": ["abts", "dpph", "frap"],
+      "expected_subject_count": 23,
+      "expected_object_set": ["material"],
+      "expected_units": ["%", "mg TE/g"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1038/s41598-025-97875-7",
+      "table_id": "Tab2",
+      "expected_row_count": 46,
+      "expected_subject_count": 23,
+      "expected_units": ["mg GAE/g", "mg RE/g"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-026-38419-5",
+      "table_id": "Tab3",
+      "expected_row_count": 30,
+      "expected_endpoints": ["abts", "carbonic_anhydrase_inhibition"],
+      "expected_subject_count": 10,
+      "expected_object_set": ["extract"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1038/s41598-026-38419-5",
+      "table_id": "Tab3",
+      "expected_row_count": 19,
+      "expected_subject_count": 10,
+      "expected_units": ["µg gallic acid /mL extract", "µg rutin /mL extract"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1021/acsomega.6c00008",
+      "table_id": "tbl3",
+      "expected_row_count": 20,
+      "expected_endpoints": ["dpph"],
+      "expected_subject_count": 4,
+      "expected_object_set": ["material"],
+      "expected_units": ["µmol TE/mL"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1021/acsomega.6c00008",
+      "table_id": "tbl3",
+      "expected_row_count": 60,
+      "expected_subject_count": 4,
+      "expected_units": ["mg C 3 G/mL", "mg CE/100 mL", "mg GAE/100 mL"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1002/fsn3.71047",
+      "table_id": "fsn371047-tbl-0002",
+      "expected_row_count": 26,
+      "expected_subject_count": 12,
+      "expected_units": ["mg CE/g", "mg GAE/g", "mg QE/g"]
+    }
+  ]
+}

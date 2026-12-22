@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "description": "Final independent holdout frozen after extractor v15. Extraction rules must not be changed in response to this evaluation.",
+  "tables": [
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-025-08936-w",
+      "table_id": "Tab4",
+      "expected_row_count": 37,
+      "expected_endpoints": ["antibacterial_mic"],
+      "expected_subject_count": 7,
+      "expected_target_count": 9,
+      "expected_object_set": ["compound", "extract"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-025-93925-2",
+      "table_id": "Tab2",
+      "expected_row_count": 2,
+      "expected_endpoints": ["dpph", "frap"],
+      "expected_subject_count": 2,
+      "expected_object_set": ["extract"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1038/s41598-025-93925-2",
+      "table_id": "Tab2",
+      "expected_row_count": 2,
+      "expected_subject_count": 1,
+      "expected_units": ["mg/g"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1007/s11130-025-01314-x",
+      "table_id": "Tab3",
+      "expected_row_count": 26,
+      "expected_endpoints": [
+        "acetylcholinesterase_inhibition",
+        "alpha_amylase_inhibition",
+        "alpha_glucosidase_inhibition",
+        "butyrylcholinesterase_inhibition",
+        "tyrosinase_inhibition"
+      ],
+      "expected_subject_count": 8,
+      "expected_object_set": ["compound", "extract"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/fsn3.4531",
+      "table_id": "fsn34531-tbl-0006",
+      "expected_row_count": 7,
+      "expected_endpoints": [
+        "acetylcholinesterase_inhibition",
+        "alpha_amylase_inhibition",
+        "carbonic_anhydrase_inhibition"
+      ],
+      "expected_subject_count": 4,
+      "expected_object_set": ["compound", "material"],
+      "expected_units": ["µg/mL"],
+      "forbidden_header_regex": "(?:^|\\|\\s)r\\s*(?:2|\\^2|²)(?:$|\\s|\\|)"
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-026-36793-8",
+      "table_id": "Tab5",
+      "expected_row_count": 7,
+      "expected_endpoints": ["inhibition_zone"],
+      "expected_subject_count": 3,
+      "expected_target_count": 5,
+      "expected_object_set": ["compound", "extract"],
+      "expected_units": ["mm"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1002/cbdv.71394",
+      "table_id": "cbdv71394-tbl-0002",
+      "expected_row_count": 6,
+      "expected_subject_count": 2,
+      "expected_units": ["mg CE/g DW", "mg GAE/g DW", "mg QE/g DW"]
+    }
+  ]
+}

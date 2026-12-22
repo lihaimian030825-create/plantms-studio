@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "policy_version": "2026-07-19-public-library-v3-expanded-isomer-hardened",
+  "status": "blocked_exact_name_promotion_blind_recall_below_gate",
+  "thresholds_frozen": false,
+  "exact_name_promotion_enabled": false,
+  "library_id": "MassBank_plant_phenolics-e7375111ddd6",
+  "library_version": "2025.10",
+  "library_spectra": 796,
+  "screening_only_rules": [
+    {
+      "minimum_cosine": 0.6,
+      "minimum_shared_fragments": 3,
+      "minimum_target_decoy_margin": 0.0
+    }
+  ],
+  "release_gate": {
+    "minimum_precision": 0.9,
+    "minimum_recall": 0.25,
+    "observed_blind_precision": 1.0,
+    "observed_blind_recall": 0.047619047619047616,
+    "observed_unknown_rejection_rate": 1.0,
+    "observed_blind_exact_correct": 1,
+    "observed_blind_exact_predictions": 1,
+    "benchmark_id": "public_spectral_blind_benchmark_v12_expanded"
+  },
+  "hard_statement": "The expanded library produced one correct blind exact-name call with no false exact calls, but blind recall remained below the release gate. Public-library names remain audit candidates until an independent blind benchmark passes both precision and recall release gates."
+}

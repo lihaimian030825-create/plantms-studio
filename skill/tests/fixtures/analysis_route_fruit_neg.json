@@ -1,0 +1,8 @@
+{
+  "continue_allowed": true,
+  "sample_matrix": "fruit",
+  "tissue_type": "fruit",
+  "flower_state": "nonflower",
+  "polarity_from_raw": "NEG",
+  "plant_rule_packages": ["fruit_general"]
+}

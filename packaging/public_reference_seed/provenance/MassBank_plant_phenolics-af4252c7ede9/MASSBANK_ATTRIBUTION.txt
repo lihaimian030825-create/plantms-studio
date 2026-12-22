@@ -1,0 +1,606 @@
+MassBank plant-phenolic subset
+Dataset: https://massbank.eu/
+Repository: https://github.com/MassBank/MassBank-data
+DOI: 10.5281/zenodo.3378723
+Only per-record CC BY/CC0 spectra were retained.
+
+MSBNK-mFam-MC11_000248	Cyanidin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000250	Pelargonidin 3-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000251	Cyanidin-3-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000252	Delphinidin 3-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC19_000056	syringic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC11_000253	Cyanidin 3-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC19_000111	3-(2-Hydroxyphenyl)acrylate	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC11_000254	Cyanidin 3,5-O-diglucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-ACES_SU-AS000211	(R,S)-Equol	CC BY	ACESx; Jonathan W. Martin Group
+MSBNK-mFam-MC19_000134	4-Hydroxycinnamaldehyde	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS000239	Daidzein	CC BY	ACESx; Jonathan W. Martin Group
+MSBNK-mFam-MC19_000137	Isoferulic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS000673	Hesperidin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-mFam-MC19_000140	Caffeic aldehyde	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS000803	Luteolin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-mFam-MC19_000141	Isovanillin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS000831	Diosmin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-ACES_SU-AS000934	Flavoxate	CC BY	ACESx; National Facility for Exposomics
+MSBNK-mFam-MC19_000144	Salicylic acid glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS001489	Hesperidin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-ACES_SU-AS001574	Luteolin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-mFam-MC19_000146	Dihydrocaffeic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-ACES_SU-AS001593	Diosmin	CC BY	ACESx; National Facility for Exposomics
+MSBNK-mFam-MC19_000149	Caffeic aldehyde	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-Athens_Univ-AU241901	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC19_000169	Sinapic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-Athens_Univ-AU241902	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC19_000171	Cinnamic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-Athens_Univ-AU241903	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC19_000178	Sinapic acid	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-Athens_Univ-AU241904	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000001	4-coumaric acid	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241905	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000029	trans-sinapic acid	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241906	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000032	4-coumaric acid	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241957	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000060	trans-sinapic acid	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241958	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000065	3,4-Dihydroxybenzoic acid	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241959	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-mFam-MC25_000094	gallic acid methyl ester	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-Athens_Univ-AU241960	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU241962	Genistein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287401	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287402	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287403	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287404	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287405	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-Athens_Univ-AU287406	Daidzein	CC BY	Nikiforos Alygizakis; Katerina Galani; Nikolaos Thomaidis; University of Athens
+MSBNK-BGC_Munich-RP004701	Kaempferol	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP004702	Kaempferol	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP004703	Kaempferol	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP004801	Luteolin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP004802	Luteolin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP004803	Luteolin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012401	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012402	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012403	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012411	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012412	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP012413	Quercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP015103	Apigenin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP015112	Apigenin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP015113	Apigenin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017101	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017102	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017103	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017111	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017112	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017113	Isoquercetin	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017301	Kaempferol-3-glucoside	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017302	Kaempferol-3-glucoside	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017303	Kaempferol-3-glucoside	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017602	Genistein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017603	Genistein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017612	Genistein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017613	Genistein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017801	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017802	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017803	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017811	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017812	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017813	Catechin(+)	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017901	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017902	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017903	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017911	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017912	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP017913	(-)-Epigallocatechin gallate	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP018101	Daidzein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP018102	Daidzein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP018103	Daidzein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP018112	Daidzein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-BGC_Munich-RP018113	Daidzein	CC BY	BGC; Helmholtz Zentrum Muenchen
+MSBNK-mFam-MC02_000709	Catechin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000710	Catechin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000715	Epicatechin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000716	Epicatechin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000717	Flavone	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000718	Flavone	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000719	Genistein	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000720	Genistein	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000721	Hesperidin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000722	Hesperidin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000725	Kaempferol	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000726	Kaempferol	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000727	Naringenin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000728	Naringenin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000731	Quercetin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000732	Quercetin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000733	Rutin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000734	Rutin	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000739	Daidzein	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC02_000740	Daidzein	CC BY	C. Broeckling; Colorado State University Proteomics and Metabolomics Facility
+MSBNK-mFam-MC03_000091	Rutin	CC BY	Sven Heiling; Emmanuel Gaquerel; MPI Chemical Ecology Jena
+MSBNK-mFam-MC05_000032	naringenin	CC BY	Gerd Balcke; IPB Halle; Germany
+MSBNK-mFam-MC05_000048	ERIODICTYOL	CC BY	Gerd Balcke; IPB Halle; Germany
+MSBNK-mFam-MC05_000185	luteolin	CC BY	Gerd Balcke; IPB Halle; Germany
+MSBNK-mFam-MC05_000187	kaempferol	CC BY	Gerd Balcke; IPB Halle; Germany
+MSBNK-mFam-MC06_000017	Catechin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000018	Epicatechin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000019	Procyanidin dimer B1	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000020	Procyanidin dimer B2	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000021	Procyanidin dimer A2	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000022	Gallocatechin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000023	Epigallocatechin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000024	Epicatechin gallate	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000025	Epigallocatechin gallate	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000026	Procyanidin trimer C1	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000028	Quercetin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000029	Quercetin 3-glucoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000030	Quercetin 3-galactoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000031	Quercetin 3-glucuronide	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000032	Quercetin 3-rhamnoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000033	Quercetin 3-rutinoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000034	Kaempferol	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000035	Kaempferol 3-glucoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000036	Kaempferol 3-rutinoside	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000038	Luteolin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000039	Luteolin 7 glu	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000040	Naringenin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000041	Phloridzin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000044	Taxifolin	CC BY	Josep Valls Fonayet; Université de Bordeaux; INRAE; UMR1332 BFP; 33882 Villenave d'Ornon; France
+MSBNK-mFam-MC06_000045	Quercetin	CC BY	NA
+MSBNK-mFam-MC07_000001	Chrysoeriol 7-O-(6''-malonyl-glucoside)	CC BY	NA
+MSBNK-mFam-MC07_000012	dihydrokaempferol	CC BY	NA
+MSBNK-mFam-MC07_000014	Naringenin	CC BY	NA
+MSBNK-mFam-MC07_000015	Naringenin	CC BY	NA
+MSBNK-mFam-MC07_000016	(+)-Afzelechin	CC BY	NA
+MSBNK-mFam-MC07_000017	(+)-Afzelechin	CC BY	NA
+MSBNK-mFam-MC07_000018	(-)-Epicatechin	CC BY	NA
+MSBNK-mFam-MC07_000020	luteolin	CC BY	NA
+MSBNK-mFam-MC07_000021	Izalpinin	CC BY	NA
+MSBNK-mFam-MC07_000023	Pectolinarigenin	CC BY	NA
+MSBNK-mFam-MC07_000024	6-Methoxyluteolin	CC BY	NA
+MSBNK-mFam-MC07_000025	Formononetin glucoside	CC BY	NA
+MSBNK-mFam-MC07_000026	Apigenin-4'-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000027	Genistein 7-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000028	Quercetin 3-galactoside	CC BY	NA
+MSBNK-mFam-MC07_000029	isorhamnetin-3-O-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000030	Malonylgenistin	CC BY	NA
+MSBNK-mFam-MC07_000031	Quercetin 3-O-malonylglucoside	CC BY	NA
+MSBNK-mFam-MC07_000032	Isorhamnetin 3-(6''-malonylglucoside)	CC BY	NA
+MSBNK-mFam-MC07_000033	Apigenin 7-O-neohesperidoside	CC BY	NA
+MSBNK-mFam-MC07_000034	Neodiosmin	CC BY	NA
+MSBNK-mFam-MC07_000035	Quercetin 3-rutinoside	CC BY	NA
+MSBNK-mFam-MC07_000036	Isorhamnetin 3-rutinoside	CC BY	NA
+MSBNK-mFam-MC07_000037	Apigenin 7-rutinoside-4'-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000038	Naringenin-7-O-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000039	Salipurposid	CC BY	NA
+MSBNK-mFam-MC07_000040	Eriodictyol-7-O-glucoside	CC BY	NA
+MSBNK-mFam-MC07_000041	Taxifolin-3-glucopyranoside	CC BY	NA
+MSBNK-mFam-MC07_000050	Vitexin 4''-O-glucoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000051	Isovitexin 2''-O-arabinoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000052	Vitexin 2''-O-rhamnoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000053	Vitexin 2''-acetate	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000065	2''-O-Glucosyl-6''-malonylvitexin	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000066	4',5,7-Trihydroxy-8-(6-O-acetyl-3-O-beta-D-glucopyranosyl-beta-D-glucopyranosyl)flavone	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000067	Germanasim E	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000068	Isospinosin	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000071	Putative_Margaritene	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000073	Tremasperin	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000074	Vitexin 2''-acetate	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000075	Vitexin 2''-O-rhamnoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000076	Vitexin 2'-xyloside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000077	Vitexin 4''-O-glucoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000078	Vitexin 6''-O-malonyl 2''-O-xyloside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000079	3-(1,3-benzodioxol-5-yl)-7-[(2S,3R,4S,5S,6R)-6-[[(2S,3R,4R)-3,4-dihydroxy-4-(hydroxymethyl)oxolan-2-yl]oxymethyl]-3,4,5-trihydroxyoxan-2-yl]oxy-6-methoxychromen-4-one	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC07_000101	Dehydrodiconiferyl alcohol 4-O-beta-D-glucopyranoside	CC BY	Jean-Chrisologue Totozafy; Institut Jean-Pierre Bourgin; INRAE; AgroParisTech; Université Paris-Saclay; Versailles; France
+MSBNK-mFam-MC09_000003	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000004	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000005	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000006	Isoginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000011	Luteolin-7-O-glucoside	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000012	Luteolin-7-O-glucoside	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000015	Luteolin-7-O-glucoside	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000016	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000017	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000018	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000019	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000020	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000021	Luteolin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000024	Bilobetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000025	Bilobetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000026	Bilobetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000027	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000028	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000029	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000030	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000036	Amentoflavone	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000037	Amentoflavone	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000115	Isorhamnetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000116	Isorhamnetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000117	Kaempferol	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000118	Kaempferol	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000123	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000124	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000125	Ginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000126	Isoginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000127	Isoginkgetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000131	Luteolin-7-O-glucoside	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000132	Luteolin-7-O-glucoside	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000133	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000134	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000135	Afzelin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000136	Luteolin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000137	Bilobetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000138	Bilobetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000139	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000140	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000141	Quercitrin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000149	Amentoflavone	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000150	Amentoflavone	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000224	Isorhamnetin	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC09_000225	Kaempferol	CC BY	Pierre-Marie Allard and Jean-Luc Wolfender; Dept. of Phytochemistry and bioactive natural products; University of Geneva - University of Lausanne; Switzerland
+MSBNK-mFam-MC11_000069	Apigenin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000070	Hesperitin-7-O-beta-rutinosid	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000071	Apigenin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000072	Hesperitin-7-O-beta-rutinosid	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000073	Hesperitin-7-O-beta-rutinosid	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000074	Dihydromyricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000075	Dihydromyricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000076	Quercetagetin 6-O-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000079	Azaleatin 3-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000080	Kaempferol-3-O-glucorhamnoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000081	Quercetin-3-O-arabinoglucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000082	Quercetin-3-O-sophoroside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000085	Dihydromyricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000086	Quercetagetin 6-O-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000087	Azaleatin 3-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000088	Kaempferol-3-O-glucorhamnoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000089	Quercetin-3-O-arabinoglucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000090	Quercetin-3-O-sophoroside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000091	Quercetin-3-O-sophoroside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000101	6,7-dihydroxy-isoflavon	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000102	Pinocembrin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000103	Baicalein	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000104	Kaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000105	Eriodictyol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000106	Quercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000107	Dihydroquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000108	Dihydroquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000110	Quercetin 5-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000111	Myricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000112	Quercetin 5,3'-dimethyl ether-1	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000113	Quercetin 5,3'-dimethyl ether-2	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000115	8-Hydroxy Kaempferol-3,8,4'-O-methylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000116	Syringetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000118	Quercetagetin 3,3',6-trimethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000120	Naringenin-7-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000121	Baicalin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000122	Kaempferol-3-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000123	Eriodictyol-7-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000124	Wogonoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000125	Quercetin 3-galactoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000127	Tiliroside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000136	Pinocembrin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000137	Baicalein	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000138	Naringenin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000140	Kaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000141	Eriodictyol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000142	Quercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000143	Dihydroquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000145	Quercetin 5-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000146	Myricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000147	Quercetin 5,3'-dimethyl ether-1	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000148	Quercetin 5,3'-dimethyl ether-2	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000149	8-Hydroxy Kaempferol-3,8,4'-O-methylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000150	Syringetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000153	Quercetagetin 3,3',6-trimethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000155	Myricetin 3,7,3',4',5'-O-Methylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000156	Naringenin-7-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000157	Baicalin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000158	Kaempferol-3-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000159	Kaempferol-3-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000160	Eriodictyol-7-O-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000161	Wogonoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000162	Quercetin 3-galactoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000164	Quercetin-5,3'-dimethylether-3-glucosid	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000165	Tiliroside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000170	Apigenin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000172	Luteolin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000173	Luteolin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000174	8-Hydroxykaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000175	Isorhamnetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000176	Quercetagetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000177	8-Hydroxy kaempferol 3,8-O-dimethylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000178	Quercetagetin 3-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000179	3,7,4'-Tri-O-methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000180	Quercetagetin 3,3'-dimethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000181	Vitexin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000182	Quercetin 3-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000183	Kaempferol 3-O-sophoroside-1	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000186	Apigenin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000187	Luteolin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000188	Luteolin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000189	8-Hydroxykaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000190	Isorhamnetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000191	Quercetagetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000192	Kaempferol 3,7,4'-trimethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000193	8-Hydroxy kaempferol 3,8-O-dimethylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000194	Quercetagetin 3-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000195	3,7,4'-Tri-O-methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000196	Quercetagetin 3,3'-dimethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000197	Kaempferol-3,7,4',5'-O-tetramethylether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000198	Vitexin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000199	Quercetin 3-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000200	Quercetin 3-gentiobioside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000202	Chrysin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000204	Luteolin 4'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000205	Tricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000206	7-Methoxyquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000207	8-Hydroxyquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000208	3',7-Dimethylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000209	Quercetagetin 4'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000210	Gossypetin 3,3'-dimethyl ether-1	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000211	Apigenin 7-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000212	Quercetin 3-rhamnoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000213	Quercetin 4'-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000215	Chrysin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000217	Luteolin 4'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000218	Tricetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000219	7-Methoxyquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000220	8-Hydroxyquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000221	3',7-Dimethylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000222	Quercetagetin 4'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000223	Gossypetin 3,3'-dimethyl ether-1	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000224	Apigenin 7-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000225	Quercetin 3-rhamnoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000226	Quercetin 4'-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000227	7-Methylkaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000228	4'-Methyleriodictyol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000229	3-O-Methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000230	Quercetagetin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000231	Luteolin 4'-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000232	7-Methylkaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000233	4'-Methyleriodictyol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000234	3-O-Methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000235	Quercetagetin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000236	Luteolin 4'-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000237	4'-O-Methylkaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000238	4'-O-Methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000239	4'-O-Methylkaempferol	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000240	4'-O-Methylquercetin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000241	Tectorigenin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000242	Herbacetin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000243	Tectorigenin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000244	Herbacetin 7-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000245	Herbacetin 8-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000246	Herbacetin 8-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000257	Wogonin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000258	Luteolin 3'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000259	6-OH-Kae-3,6,4'-OMe	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000260	Myricetin 3,7,3',4'-tetramethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000261	Luteolin 7-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000262	Myricetin 3-O-galactoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000263	Naringenin-7-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000264	Kaempferol-3-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000265	Quercetin 3-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000266	Wogonin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000267	Luteolin 3'-methyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000268	7,3',4'-tri-O-methylluteolin	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000269	6-OH-Kae-3,6,4'-OMe	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000270	Quercetin-3,7,3',4'-tetramethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000271	Myricetin 3,7,3',4'-tetramethyl ether	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000272	Luteolin 7-glucoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000273	Myricetin 3-O-galactoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000274	Naringenin-7-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000275	Naringenin-7-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000276	Kaempferol-3-O-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC11_000277	Quercetin 3-rutinoside	CC BY	Jörg Ziegler; Leibniz-Institute of Plant Biochemistry; Halle; Germany
+MSBNK-mFam-MC13_000003	Rutin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000004	Fisetin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000005	Luteolin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000006	Apigenin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000007	Taxifolin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000009	Syringetin-3-o-glucoside	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000010	Myricetin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000011	Isorhamnetin 3-O-glucoside	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000012	Isorhamnetin 3-rutinoside	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000014	Cyanidin 3-O-rutinoside	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000017	Quercetin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC13_000020	Naringin	CC BY	Luca Nicolotti; Maryam Taraji; Natoiya Lloyd
+MSBNK-mFam-MC15_000001	Anthocyanin.A1	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000002	Anthocyanin.A10	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000004	Anthocyanin.A4	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000005	Anthocyanin.A8	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000016	Isovitexin	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000017	Kaempferol.Glc.Rha	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000018	Kaempferol.Glc.Rha.Rha	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000019	Kaempferol 3,7-di-O-rhamnoside	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000020	Quercetin.Glc.Rha	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC15_000021	Quercetin.Glc.Rha.Rha	CC BY	Perez de Souza; L.
+MSBNK-mFam-MC16_000009	catechin	CC BY	Michael Reichelt; Nathalie Lackus; MPI for Chemical Ecology; Jena; Germany
+MSBNK-mFam-MC19_000015	Kaempferol 3-rutinoside-7-glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000016	Taxifolin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000017	Quercetin-3-(2''-Apiosyl-6''rhamnosylglucoside)	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000018	Petunidin-3-Caffeoyl rutinoside-5-glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000019	Delphinidin-3-coumaroyl rutinoside-5-glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000020	Petunidin-3-coumaroyl rutinoside-5-glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000021	Cyanidin-3-coumaroyl rutinoside-5-glucoside	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000037	Taxifolin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000086	Orientin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000087	Saponarin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000089	Narirutin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000090	Naringin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000092	Poncirin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000093	Homoeriodictyol	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000094	Diosmetin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000095	Naringenin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000096	Sinensetin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000097	Tangeretin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000098	5-Methoxyflavone	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000099	Acacetin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000100	Nobiletin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000104	Bavachinin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000124	Liquiritigenin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000130	Bavachinin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000138	Catechin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000139	Epigallocatechin gallate	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000147	Cianidanol	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000148	Epigallocatechin gallate	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000159	Liquiritigenin	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000177	Amentoflavone	CC BY	Romain Larbat; Jeremy Grosjean; INRA; Nancy; France
+MSBNK-mFam-MC19_000194	Quercetin-3-rutinoside-7-glucoside	CC BY	Romain Larbat; Jeremy Grosjean
+MSBNK-mFam-MC19_000198	Rutin	CC BY	Romain Larbat; Jeremy Grosjean
+MSBNK-mFam-MC20_000007	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000240	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000241	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000242	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000243	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000244	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000385	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000386	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000387	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000388	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000389	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000390	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000443	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000444	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000445	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000446	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000447	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_000448	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001048	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001280	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001281	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001282	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001283	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001284	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001285	Biochanin A	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001408	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001409	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001410	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001411	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001412	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001413	Daidzein	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001457	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001458	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001459	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001460	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001461	Equol	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001468	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001469	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001470	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001471	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001472	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC20_001473	Formononetin	CC BY	Stacey N Reinke; Mary C Boyce; David I Broadhurst; Centre for Integrative Metabolomics & Computational Biology; School of Science; Edith Cowan University; Perth; Australia
+MSBNK-mFam-MC21_000007	Prenylnaringenin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000008	Prenylnaringenin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000048	Quercetin-3-glucoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000053	Naringenin, 4',5,7-trihydroxyflavanone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000106	Prenylnaringenin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000141	Apigenin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000183	Luteolin-7-O-glucoside	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000184	Luteolin-7-O-glucoside	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000199	Naringenin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000205	Daidzin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000206	Daidzin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000207	Daidzin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000223	Rutin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000224	Isorhamnetin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000225	Myricetin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000229	(-)- Epicatechin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000230	(+)-Catechin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000237	Quercetin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000245	Procyanidin B2	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000249	Hesperidin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000253	Apigenin-7-O-glucoside	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000254	Apigenin-7-O-glucoside	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000255	Apigenin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000256	Baicalein	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000257	Coumestrol	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000258	Daidzein	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000259	Diosmetin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000261	3,3',4',7-Tetrahydroxyflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000262	Galangin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000263	Isorhamnetin 3-O-neohesperidoside	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000264	3',4',5,7-Tetrahydroxyflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000268	5,4'-dihydroxy-7-methoxyisoflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000269	5,4'-dihydroxy-7-methoxyisoflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000277	(+)-Catechin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000278	(+)-Catechin	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000279	5,7-Dihydroxyflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000285	4',5,7-Trihydroxyisoflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000293	Hesperidin methylchalcone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000321	kaempferitrin	CC BY	TODO
+MSBNK-mFam-MC21_000324	Kaempferol 3-O-beta-(alpha-Rha(1->2)-Glc)-7-O-alpha-Rha (K 3-(Rha-Glc)-7-Rha)	CC BY	TODO
+MSBNK-mFam-MC21_000325	Cyanidin 3-O-[2-O-(2-O-(sinapoyl)-xylosyl)-6-O-(p-coumaroyl))-glucoside] 5-O-[6-O-(malonyl) glucoside]	CC BY	TODO
+MSBNK-mFam-MC21_000339	Arabidopsis Anthocyanin A8	CC BY	TODO
+MSBNK-mFam-MC21_000418	Luteolin-7-O-glucoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000419	Luteolin-7-O-glucoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000436	cyanidin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000439	Flavone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000453	Genistein;Prunetol	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000455	Cyanidin-3-O-glucoside, Kuromanin, M+	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000457	4',5,7-Trihydroxyflavanone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000474	Daidzin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000475	Daidzin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000500	Quercetin 3-o-rutinoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000501	Myricetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000505	Isorhamnetin, 3-Methylquercetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000532	5,7-Dihydroxyflavone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000533	(-)- Epicatechin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000534	Hesperidin methylchalcone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000556	Formononetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000558	Procyanidin B2	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000567	Hesperidin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000576	Naringin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000577	Naringin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000585	Fisetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000597	Apigenin-7-O-glucoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000598	5,6,7-Trihydroxyflavone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000606	(+)-Catechin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000607	5,7-Dihydroxyflavone	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000611	Coumestrol	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000618	Luteolin 4'-methyl ether	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000624	Isorhamnetin 3-O-neohesperidoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000625	Isorhamnetin 3-O-neohesperidoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000626	Isorhamnetin-3-O-neohesperidoside	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000629	Prunetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000634	Genistein	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000734	Formononetin	CC BY	Stefanie Döll; Hendrik Treutler
+MSBNK-mFam-MC21_000756	Kaempferol	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000757	Kaempferol	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000758	Kaempferol	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000761	3',4',5,7-Tetrahydroxyflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC21_000781	7-Hydroxy-4'-methoxyisoflavone	CC BY	Stefanie Doell IPB
+MSBNK-mFam-MC25_000002	6-prenyl naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000003	8-prenyl naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000006	(+)-catechin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000010	(-)-epicatechin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000011	(-)-epicatechin gallate	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000012	(-)-epigallocatechin gallate	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000013	hesperidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000014	isorhamnetin 3-O-glucoside	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000015	isoxanthohumol	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000020	naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000021	naringin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000022	neohesperidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000024	rhamnetin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000028	tiliroside	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000031	vitexin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000033	6-prenyl naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000034	8-prenyl naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000036	(+)-catechin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000039	(-)-epicatechin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000040	(-)-epicatechin gallate	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000041	(-)-epigallocatechin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000042	(-)-epigallocatechin gallate	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000043	hesperidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000044	isorhamnetin 3-O-glucoside	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000045	isoxanthohumol	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000049	malvidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000050	naringenin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000051	naringin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000052	neohesperidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000053	pelargonidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece
+MSBNK-mFam-MC25_000054	peonidin	CC BY	Maria Halabalaki; Division of Pharmacognosy and Natural Products Chemistry; University of Athens; Greece

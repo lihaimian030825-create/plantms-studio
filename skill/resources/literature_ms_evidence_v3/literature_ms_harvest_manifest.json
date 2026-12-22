@@ -1,0 +1,116 @@
+{
+  "schema_version": 4,
+  "status": "complete_open_literature_ms_harvest",
+  "requested_fulltext_articles": 500,
+  "prior_fulltext_articles": 0,
+  "new_fulltext_articles_fetched": 500,
+  "search_result_articles": 600,
+  "fulltext_articles_fetched": 500,
+  "articles_with_usable_ms_rows": 66,
+  "articles_without_usable_ms_rows": 434,
+  "open_fulltext_ms_rows_before_commercial_filter": 2251,
+  "rowspan_continuation_groups_merged": 91,
+  "rowspan_continuation_rows_collapsed": 123,
+  "open_fulltext_ms_rows": 1743,
+  "existing_curated_ms_rows": 59,
+  "existing_curated_rows_in_output": 0,
+  "existing_rows_rejected_by_numeric_or_identity_gate": 19,
+  "combined_ms_evidence_rows": 1743,
+  "commercial_compatible_open_rows": 1743,
+  "commercial_compatible_existing_rows": 0,
+  "commercial_rows_excluded_total": 543,
+  "commercial_open_rows_excluded": 484,
+  "commercial_existing_rows_excluded": 59,
+  "duplicate_evidence_rows_excluded": 24,
+  "search_errors": [],
+  "fetch_errors": [
+    {
+      "pmcid": "PMC12996417",
+      "doi": "10.1007/s10787-026-02124-6",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12466582",
+      "doi": "10.3390/antiox14091039",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12344724",
+      "doi": "10.1002/fsn3.70733",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC10901891",
+      "doi": "10.1038/s41598-024-55541-4",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11768602",
+      "doi": "10.3390/plants14020281",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12807807",
+      "doi": "10.1016/j.fochx.2025.103421",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11939355",
+      "doi": "10.3390/antiox14030246",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12844145",
+      "doi": "10.3390/molecules31020371",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12675445",
+      "doi": "10.3389/fpls.2025.1701374",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11986708",
+      "doi": "10.21769/bioprotoc.5259",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11356901",
+      "doi": "10.3390/molecules29163760",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11795999",
+      "doi": "10.1186/s13007-025-01331-6",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11509892",
+      "doi": "10.3390/molecules29204817",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC12283096",
+      "doi": "10.1111/tpj.70353",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC11990232",
+      "doi": "10.3390/molecules30071601",
+      "error": "HTTPError"
+    },
+    {
+      "pmcid": "PMC13208716",
+      "doi": "10.3390/metabo16050312",
+      "error": "HTTPError"
+    }
+  ],
+  "commercial_only": true,
+  "resumed_from_checkpoint": false,
+  "outputs": {
+    "evidence": "skill\\resources\\literature_ms_evidence_v3\\literature_ms_evidence.csv",
+    "article_audit": "skill\\resources\\literature_ms_evidence_v3\\open_fulltext_article_audit.csv",
+    "table_rejections": "skill\\resources\\literature_ms_evidence_v3\\literature_ms_table_rejections.csv"
+  },
+  "hard_statement": "Only rows with a DOI, compound name, precursor m/z, and at least one lower-mass MS2 fragment enter the matching library. Method-only papers and tables without explicit MS2 are rejected. When commercial_only is enabled, every output row must explicitly declare commercial_use_allowed=true."
+}

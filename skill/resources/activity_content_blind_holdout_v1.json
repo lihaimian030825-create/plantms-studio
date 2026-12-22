@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "description": "Frozen post-development holdout. The extractor must not be changed after this file is authored for this evaluation run.",
+  "tables": [
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41538-025-00503-x",
+      "table_id": "Tab3",
+      "expected_row_count": 15,
+      "expected_endpoints": ["abts", "antioxidant_index_50", "dpph", "electrochemical_index", "frap"],
+      "expected_subject_count": 3,
+      "expected_object_set": ["extract"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1038/s41538-025-00503-x",
+      "table_id": "Tab3",
+      "expected_row_count": 3,
+      "expected_subject_count": 3
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1038/s41598-025-20577-7",
+      "table_id": "Tab5",
+      "expected_row_count": 12,
+      "expected_endpoints": ["abts", "dpph"],
+      "expected_subject_count": 6,
+      "expected_units": ["µg/ml"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/cbdv.202502485",
+      "table_id": "cbdv70802-tbl-0002",
+      "expected_row_count": 14,
+      "expected_endpoints": ["dpph", "reducing_power"],
+      "expected_subject_count": 7,
+      "expected_object_set": ["compound", "extract"],
+      "expected_units": ["µg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1002/cbdv.202500400",
+      "table_id": "cbdv70100-tbl-0001",
+      "expected_row_count": 12,
+      "expected_endpoints": ["abts", "dpph"],
+      "expected_subject_count": 6,
+      "expected_object_set": ["compound", "extract", "fraction"],
+      "expected_units": ["mg/mL"]
+    },
+    {
+      "evidence_type": "activity",
+      "doi": "10.1016/j.fochx.2025.102485",
+      "table_id": "t0010",
+      "expected_row_count": 20,
+      "expected_endpoints": ["inhibition_zone"],
+      "expected_subject_count": 5,
+      "expected_target_count": 4,
+      "expected_units": ["mm"]
+    },
+    {
+      "evidence_type": "content",
+      "doi": "10.1016/j.ultsonch.2026.107924",
+      "table_id": "t0035",
+      "expected_row_count": 20,
+      "expected_subject_count": 3,
+      "expected_units": ["mg/g", "mg/mL"]
+    }
+  ]
+}

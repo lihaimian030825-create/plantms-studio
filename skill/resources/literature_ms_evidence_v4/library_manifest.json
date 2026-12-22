@@ -1,0 +1,24 @@
+{
+  "version": "literature-ms-v4-20261008",
+  "input_rows": 403,
+  "eligible_screening_rows": 403,
+  "review_required_rows": 0,
+  "original_sha256": "b79dc4a02569d1e4bc90b545b09757c79e31f5259324ef8a987ef12d3cfa41c1",
+  "sha256": "da3bd8aa38b8c086c09303b9a7fc3a5106c6c116ab8bd0d2ae96802d7ed4d03a",
+  "review_status_counts": {
+    "source_checked_screening": 403
+  },
+  "new_ms_evidence_rows": 0,
+  "formal_identity_admissions": 0,
+  "original_preserved": true,
+  "statement": "Only eligible screening rows retained in active matching library; excluded rows recoverable from maintenance backup; no chemical identity confirmed.",
+  "cleanup": {
+    "utc": "2026-10-12T15:52:40.908598+00:00",
+    "prior_sha256": "a707bbfe6e10aa1faac35820c0e4ea4063747bb99914910286705bd10df6a9f1",
+    "removed_rows": 1340,
+    "retained_rows": 403,
+    "rule": "exact_audited_production_screening_exclusions",
+    "retained_row_fields_unchanged": true,
+    "identity_confirmed": false
+  }
+}

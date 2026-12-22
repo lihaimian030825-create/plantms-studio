@@ -1,0 +1,13 @@
+﻿journal,query,source_priority,returned_rows,accepted_or_updated_rows,unique_total_after_query
+Food Chemistry,LC-MS phenolic compounds flavonoids anthocyanins,food_chemistry_priority,1000,70,70
+Food Chemistry,UHPLC QTOF plant metabolite profiling,food_chemistry_priority,1000,44,114
+Food Chemistry,mass spectrometry fruit phytochemicals polyphenols,food_chemistry_priority,1000,113,227
+Food Chemistry,LC-HRMS food bioactive compounds,food_chemistry_priority,1000,12,239
+Food Chemistry,tandem mass spectrometry flavonoid glycosides phenolic acids,food_chemistry_priority,1000,17,256
+Food Chemistry,Orbitrap metabolomics berries plant secondary metabolites,food_chemistry_priority,1000,58,314
+Journal of Agricultural and Food Chemistry,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,35,349
+Journal of Agricultural and Food Chemistry,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,32,381
+Journal of Agricultural and Food Chemistry,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,87,468
+Journal of Agricultural and Food Chemistry,LC-HRMS food bioactive compounds,general_lcms_journal,1000,4,472
+Food Research International,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,53,525
+Food Research International,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,41,566

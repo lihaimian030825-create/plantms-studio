@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "policy_name": "PlantMS literature evidence model routing",
+  "routes": {
+    "bulk_field_extraction": {
+      "primary_model": "gpt-5.4-mini",
+      "fallback_model": "gpt-5.6-terra",
+      "automatic_fallback": true,
+      "may_admit_evidence": false
+    },
+    "complex_table_review": {
+      "primary_model": "gpt-5.6-terra",
+      "fallback_model": "gpt-5.6-sol",
+      "automatic_fallback": false,
+      "may_admit_evidence": false
+    },
+    "identity_conflict_review": {
+      "primary_model": "gpt-5.6-terra",
+      "fallback_model": "gpt-5.6-sol",
+      "automatic_fallback": false,
+      "may_admit_evidence": false
+    },
+    "user_query_and_template": {
+      "primary_model": "gpt-5.6-luna",
+      "fallback_model": "gpt-5.6-terra",
+      "automatic_fallback": true,
+      "may_admit_evidence": false
+    },
+    "parser_development": {
+      "primary_model": "gpt-5.6-sol",
+      "fallback_model": "",
+      "automatic_fallback": false,
+      "may_admit_evidence": false
+    }
+  },
+  "hard_gates": [
+    "source_replay_passed",
+    "explicit_doi",
+    "object_scope_resolved",
+    "unit_and_method_normalized",
+    "compound_identity_resolved",
+    "paper_level_split_group_present"
+  ],
+  "statement": "Models may propose structured repairs. Deterministic validation and human-confirmed admission remain mandatory."
+}

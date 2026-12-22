@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "massbank_plant_phenolics",
+      "display_name": "MassBank plant phenolics",
+      "api_base": "https://massbank.eu/MassBank-api",
+      "metadata_url": "https://massbank.eu/MassBank-api/metadata",
+      "dataset_url": "https://massbank.eu/",
+      "repository_url": "https://github.com/MassBank/MassBank-data",
+      "dataset_doi": "10.5281/zenodo.3378723",
+      "queries": [
+        "Anthocyanin",
+        "Flavonoid",
+        "Phenolic acid",
+        "Proanthocyanidin"
+      ],
+      "preferred_contributors": [
+        "ACES_SU",
+        "Athens_Univ",
+        "BGC_Munich",
+        "mFam",
+        "Washington_State_Univ"
+      ],
+      "allowed_record_licenses": [
+        "CC BY",
+        "CC BY 4.0",
+        "CC-BY-4.0",
+        "CC0",
+        "CC0 1.0"
+      ],
+      "excluded_license_tokens": [
+        "NC",
+        "NONCOMMERCIAL"
+      ],
+      "allowed_use": "commercial_with_attribution",
+      "require_ms_type": "MS2",
+      "require_ionization": "ESI",
+      "minimum_fragment_peaks": 3
+    }
+  ]
+}

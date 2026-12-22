@@ -1,0 +1,14 @@
+{
+  "application_version": "0.14.44",
+  "reference_spectra": 600,
+  "positive_spectra": 342,
+  "negative_spectra": 258,
+  "active_literature_screening_rows": 403,
+  "private_literature_included": false,
+  "user_experiments_included": false,
+  "api_credentials_included": false,
+  "third_party_wiff_converter_included": false,
+  "runtime_files": 3031,
+  "spectrum_sha256": "af4252c7ede9eb9b578aa6c9ccc55f50d7030a6ed7cd796965a8dd614b88d98f",
+  "literature_sha256": "da3bd8aa38b8c086c09303b9a7fc3a5106c6c116ab8bd0d2ae96802d7ed4d03a"
+}

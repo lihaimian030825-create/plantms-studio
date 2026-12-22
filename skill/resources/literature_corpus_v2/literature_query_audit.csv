@@ -1,0 +1,28 @@
+﻿journal,query,source_priority,returned_rows,accepted_or_updated_rows,unique_total_after_query
+Food Chemistry,LC-MS phenolic compounds flavonoids anthocyanins,food_chemistry_priority,1000,71,71
+Food Chemistry,UHPLC QTOF plant metabolite profiling,food_chemistry_priority,1000,44,115
+Food Chemistry,mass spectrometry fruit phytochemicals polyphenols,food_chemistry_priority,1000,112,227
+Food Chemistry,LC-HRMS food bioactive compounds,food_chemistry_priority,1000,12,239
+Food Chemistry,tandem mass spectrometry flavonoid glycosides phenolic acids,food_chemistry_priority,1000,17,256
+Food Chemistry,Orbitrap metabolomics berries plant secondary metabolites,food_chemistry_priority,1000,59,315
+Journal of Agricultural and Food Chemistry,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,35,350
+Journal of Agricultural and Food Chemistry,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,32,382
+Journal of Agricultural and Food Chemistry,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,87,469
+Journal of Agricultural and Food Chemistry,LC-HRMS food bioactive compounds,general_lcms_journal,1000,4,473
+Food Research International,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,53,526
+Food Research International,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,41,567
+Food Research International,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,21,588
+Food Research International,LC-HRMS food bioactive compounds,general_lcms_journal,1000,5,593
+Phytochemical Analysis,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,233,826
+Phytochemical Analysis,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,54,880
+Phytochemical Analysis,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,85,965
+Phytochemical Analysis,LC-HRMS food bioactive compounds,general_lcms_journal,1000,10,975
+Journal of Chromatography A,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,3,978
+Journal of Chromatography A,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,2,980
+Journal of Chromatography A,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,59,1039
+Journal of Chromatography A,LC-HRMS food bioactive compounds,general_lcms_journal,1000,7,1046
+Journal of Chromatography B,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,7,1053
+Journal of Chromatography B,UHPLC QTOF plant metabolite profiling,general_lcms_journal,1000,8,1061
+Journal of Chromatography B,mass spectrometry fruit phytochemicals polyphenols,general_lcms_journal,1000,7,1068
+Journal of Chromatography B,LC-HRMS food bioactive compounds,general_lcms_journal,1000,3,1071
+Analytical and Bioanalytical Chemistry,LC-MS phenolic compounds flavonoids anthocyanins,general_lcms_journal,1000,29,1100

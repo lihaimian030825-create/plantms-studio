@@ -1,0 +1,33 @@
+# Runtime dependencies verified on 2026-07-10 with Python 3.14.3.
+PySide6==6.11.1
+PySide6-Fluent-Widgets==1.11.2
+pymzml==2.6.1
+pyopenms==3.5.0
+Pillow==12.2.0
+openai==2.45.0
+pypdf==6.13.3
+python-docx==1.2.0
+openpyxl==3.1.5
+lxml==6.0.2
+et_xmlfile==2.0.0
+
+# OpenAI SDK transitive dependencies pinned for reproducible Agent builds.
+annotated-types==0.7.0
+anyio==4.14.1
+certifi==2026.6.17
+colorama==0.4.6
+distro==1.9.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.18
+jiter==0.16.0
+pydantic==2.13.4
+pydantic-core==2.46.4
+sniffio==1.3.1
+tqdm==4.68.4
+typing-extensions==4.16.0
+typing-inspection==0.4.2
+
+# Build-only dependency. Keep out of the runtime environment when not building.
+pyinstaller==6.16.0
